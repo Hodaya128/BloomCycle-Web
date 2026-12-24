@@ -1,39 +1,227 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BloomCycle</title>
-  <meta name="description" content="Understand your cycle through temperature and patterns.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BloomCycle – Cycle awareness, simplified</title>
+  <meta name="description" content="BloomCycle turns one morning temperature into one color and one clear reason. Private and on-device: no account, no servers, no ads.">
+  <meta name="theme-color" content="#FBF3F0">
+  <meta property="og:title" content="BloomCycle – Cycle awareness, simplified">
+  <meta property="og:description" content="One temperature, one color, one reason. Private, on-device, no account.">
+  <meta property="og:image" content="assets/app-today.jpg">
+  <meta name="apple-itunes-app" content="app-id=6836523152">
+  <link rel="preload" href="fonts/DMSans-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <header class="site-header">
-    <img src="assets/bloomcycle-logo.png" alt="BloomCycle" class="site-logo">
-    <p class="tagline">Understand your cycle through temperature and patterns.</p>
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="BloomCycle home">
+        <img class="brand-mark" src="assets/logo-128.png" width="36" height="36" alt="">
+        BloomCycle
+      </a>
+      <a class="nav-link" href="https://apps.apple.com/app/id6836523152">Get the app</a>
+    </div>
   </header>
 
-  <main class="container" style="text-align: center;">
-    <span class="badge">Coming Soon</span>
+  <main id="top">
 
-    <p style="font-size: 1.05rem; color: #3d2828; max-width: 420px; margin: 0 auto 8px;">
-      A simple fertility awareness app that helps you track basal body temperature
-      and understand your cycle patterns — privately, simply, and without an account.
-    </p>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Basal temperature · cycle awareness</p>
+          <h1>Cycle awareness, simplified.</h1>
+          <p class="lede">Take your temperature each morning. BloomCycle turns it into a clear daily status and tells you why, in plain words.</p>
+          <ul class="triad" aria-label="How BloomCycle works in short">
+            <li><strong>One</strong> temperature</li>
+            <li><strong>One</strong> color</li>
+            <li><strong>One</strong> reason</li>
+          </ul>
+          <a class="btn" href="https://apps.apple.com/app/id6836523152">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c.02 2.53 2.22 3.37 2.25 3.38-.02.06-.35 1.2-1.16 2.38-.7 1.02-1.42 2.04-2.57 2.06-1.12.02-1.48-.67-2.77-.67-1.28 0-1.68.65-2.75.69-1.1.04-1.95-1.1-2.66-2.12-1.44-2.09-2.55-5.9-1.07-8.48.74-1.28 2.05-2.09 3.48-2.11 1.08-.02 2.1.73 2.77.73.66 0 1.9-.9 3.2-.77.55.02 2.08.22 3.07 1.67-.08.05-1.83 1.07-1.81 3.24M14.27 4.4c.59-.71.99-1.7.88-2.69-.85.03-1.88.57-2.49 1.28-.55.63-1.03 1.64-.9 2.61.95.07 1.92-.48 2.51-1.2"/></svg>
+            Download on the App Store
+          </a>
+          <p class="btn-note">For iPhone. No account needed.</p>
+        </div>
 
-    <nav class="nav-links">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="support.html">Support</a>
-    </nav>
+        <div class="hero-visual">
+          <span class="blob blob-a" aria-hidden="true"></span>
+          <span class="blob blob-b" aria-hidden="true"></span>
+          <svg class="dot-ring" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200.0" cy="12.0" r="6" fill="#9A5A55"/><circle cx="241.8" cy="16.7" r="5" fill="#EBC6BC"/><circle cx="281.6" cy="30.6" r="5" fill="#EBC6BC"/><circle cx="317.2" cy="53.0" r="5" fill="#EBC6BC"/><circle cx="347.0" cy="82.8" r="5" fill="#EBC6BC"/><circle cx="369.4" cy="118.4" r="5" fill="#EBC6BC"/><circle cx="383.3" cy="158.2" r="5" fill="#EBC6BC"/><circle cx="388.0" cy="200.0" r="6" fill="#9A5A55"/><circle cx="383.3" cy="241.8" r="5" fill="#EBC6BC"/><circle cx="369.4" cy="281.6" r="5" fill="#EBC6BC"/><circle cx="347.0" cy="317.2" r="5" fill="#EBC6BC"/><circle cx="317.2" cy="347.0" r="5" fill="#EBC6BC"/><circle cx="281.6" cy="369.4" r="5" fill="#EBC6BC"/><circle cx="241.8" cy="383.3" r="5" fill="#EBC6BC"/><circle cx="200.0" cy="388.0" r="6" fill="#9A5A55"/><circle cx="158.2" cy="383.3" r="5" fill="#EBC6BC"/><circle cx="118.4" cy="369.4" r="5" fill="#EBC6BC"/><circle cx="82.8" cy="347.0" r="5" fill="#EBC6BC"/><circle cx="53.0" cy="317.2" r="5" fill="#EBC6BC"/><circle cx="30.6" cy="281.6" r="5" fill="#EBC6BC"/><circle cx="16.7" cy="241.8" r="5" fill="#EBC6BC"/><circle cx="12.0" cy="200.0" r="6" fill="#9A5A55"/><circle cx="16.7" cy="158.2" r="5" fill="#EBC6BC"/><circle cx="30.6" cy="118.4" r="5" fill="#EBC6BC"/><circle cx="53.0" cy="82.8" r="5" fill="#EBC6BC"/><circle cx="82.8" cy="53.0" r="5" fill="#EBC6BC"/><circle cx="118.4" cy="30.6" r="5" fill="#EBC6BC"/><circle cx="158.2" cy="16.7" r="5" fill="#EBC6BC"/></svg>
+          <div class="phone">
+            <img src="assets/app-today.jpg" width="443" height="917"
+                 alt="BloomCycle Today screen: cycle day 23, 36.84 °C, a green Low fertility status and the explanation 'Ovulation has passed'.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>Three steps, every morning</h2>
+          <p>It takes less than a minute, and the app does the reading for you.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="step-num">1</div>
+            <h3>Measure</h3>
+            <p>Take your temperature when you wake up, before you get out of bed, at about the same time each day.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">2</div>
+            <h3>Log</h3>
+            <p>Enter the temperature in a few taps, and mark the days of your period when it comes.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">3</div>
+            <h3>Understand</h3>
+            <p>See today's color, with a short explanation of what your data shows and why.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colours -->
+    <section id="colors">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">The three colors</p>
+          <h2>One color, with a reason</h2>
+          <p>Every status is based on the temperatures and cycle history you log, and always comes with the reason behind it.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card status-card">
+            <span class="status-dot s-red" aria-hidden="true"></span>
+            <div>
+              <p class="status-label">Red</p>
+              <h3>Possible fertility</h3>
+              <p>Treat today as possibly fertile.</p>
+            </div>
+          </div>
+          <div class="card status-card">
+            <span class="status-dot s-yellow" aria-hidden="true"></span>
+            <div>
+              <p class="status-label">Yellow</p>
+              <h3>Fertility unclear</h3>
+              <p>BloomCycle can't estimate today with confidence, so it says so.</p>
+            </div>
+          </div>
+          <div class="card status-card">
+            <span class="status-dot s-green" aria-hidden="true"></span>
+            <div>
+              <p class="status-label">Green</p>
+              <h3>Low fertility</h3>
+              <p>Lower fertility based on your data. Never zero.</p>
+            </div>
+          </div>
+        </div>
+        <p class="colours-note">These colors are estimates to help you understand your cycle. They are not a guaranteed method of contraception.</p>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section id="privacy">
+      <div class="wrap">
+        <div class="privacy-panel">
+          <span class="blob blob-c" aria-hidden="true"></span>
+          <p class="eyebrow">Privacy</p>
+          <h2>Your cycle stays on your phone</h2>
+          <p style="color:var(--muted);margin:0;max-width:36em">BloomCycle stores everything locally on your device. Nothing is sent to external servers or cloud services.</p>
+          <ul class="checks">
+            <li><span class="tick" aria-hidden="true">✓</span><div><strong>No account</strong><span class="d">No sign-up, no email address, no phone number.</span></div></li>
+            <li><span class="tick" aria-hidden="true">✓</span><div><strong>No servers</strong><span class="d">Temperatures, period dates and settings are saved on your phone only.</span></div></li>
+            <li><span class="tick" aria-hidden="true">✓</span><div><strong>No ads, no tracking</strong><span class="d">No advertising or analytics SDKs. Your usage is not shared with third parties.</span></div></li>
+            <li><span class="tick" aria-hidden="true">✓</span><div><strong>Export or delete any time</strong><span class="d">Export a copy for your doctor or a backup, which you send where you choose, or delete all your data from Settings.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions, answered</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>What do I need to use BloomCycle?</summary>
+            <p>An iPhone and a thermometer, ideally a basal thermometer that shows two decimal places. Take your temperature each morning right after waking, before you get up, and log it in the app.</p>
+          </details>
+          <details>
+            <summary>Can I use BloomCycle as contraception?</summary>
+            <p>No. BloomCycle is a cycle awareness tool, not a contraceptive. Its indicators are estimates and should not be considered a guaranteed method of contraception. Talk to a doctor about contraception.</p>
+          </details>
+          <details>
+            <summary>Why is my status yellow?</summary>
+            <p>Yellow means BloomCycle can't estimate today with confidence, for example when there isn't enough data yet or your temperatures don't show a clear pattern. The app always tells you the reason.</p>
+          </details>
+          <details>
+            <summary>Do I need an account? Where is my data stored?</summary>
+            <p>No account is needed. All your data is stored on your phone. Nothing is sent to external servers, and it only leaves your device if you choose to export or back it up and share it yourself.</p>
+          </details>
+          <details>
+            <summary>How do I delete my data?</summary>
+            <p>You can delete all your data from Settings in the app. If you uninstall BloomCycle, locally stored app data is normally removed from your device; device-level backups may keep copies depending on your backup settings.</p>
+          </details>
+          <details>
+            <summary>Who is BloomCycle for?</summary>
+            <p>Adults aged 18 and older who want to understand their own cycle better. Users under 18 should not use the app.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer -->
+    <section id="disclaimer">
+      <div class="wrap">
+        <div class="disclaimer">
+          <h2>Important: BloomCycle is not a medical device</h2>
+          <p>BloomCycle is a cycle awareness tool designed to help you better understand your menstrual cycle and fertility patterns. It does not diagnose, treat, or prevent any medical condition.</p>
+          <p><strong>It is not a contraceptive.</strong> The red, yellow and green indicators are estimates based on the data you log and should not be considered a guaranteed method of contraception.</p>
+          <p><strong>It is not a substitute for medical advice.</strong> BloomCycle does not replace professional medical advice, diagnosis, treatment or clinical fertility monitoring. Always talk to a doctor or other qualified health professional about questions regarding your health, your cycle, contraception, medication or fertility.</p>
+          <p>Contact a doctor or emergency services right away if you have severe pelvic or abdominal pain, very heavy bleeding, fainting, fever, or bleeding during pregnancy. BloomCycle cannot detect or warn you about medical problems.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="wrap">
+        <div class="card">
+          <h2>Start with tomorrow morning</h2>
+          <p class="lede" style="margin-left:auto;margin-right:auto">One temperature. One color. One reason.</p>
+          <a class="btn" href="https://apps.apple.com/app/id6836523152">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c.02 2.53 2.22 3.37 2.25 3.38-.02.06-.35 1.2-1.16 2.38-.7 1.02-1.42 2.04-2.57 2.06-1.12.02-1.48-.67-2.77-.67-1.28 0-1.68.65-2.75.69-1.1.04-1.95-1.1-2.66-2.12-1.44-2.09-2.55-5.9-1.07-8.48.74-1.28 2.05-2.09 3.48-2.11 1.08-.02 2.1.73 2.77.73.66 0 1.9-.9 3.2-.77.55.02 2.08.22 3.07 1.67-.08.05-1.83 1.07-1.81 3.24M14.27 4.4c.59-.71.99-1.7.88-2.69-.85.03-1.88.57-2.49 1.28-.55.63-1.03 1.64-.9 2.61.95.07 1.92-.48 2.51-1.2"/></svg>
+            Download on the App Store
+          </a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer class="site-footer">
-    <p>&copy; 2026 BloomCycle &middot; <a href="mailto:bloomcycle12@gmail.com">bloomcycle12@gmail.com</a></p>
-    <nav>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="support.html">Support</a>
-    </nav>
+  <footer>
+    <div class="wrap">
+      <nav class="foot-links" aria-label="Footer">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="support.html">Support</a>
+        <a href="#disclaimer">Disclaimer</a>
+        <a href="mailto:bloomcycle12@gmail.com">Contact: bloomcycle12@gmail.com</a>
+        <a href="https://apps.apple.com/app/id6836523152">App Store</a>
+      </nav>
+      <p class="foot-small">BloomCycle is a cycle awareness tool for adults 18+. It is not a contraceptive, not a medical device and not a substitute for medical advice.</p>
+      <p class="foot-small">© 2026 BloomCycle. Apple, the Apple logo and iPhone are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
+    </div>
   </footer>
 
 </body>
